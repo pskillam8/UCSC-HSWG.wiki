@@ -1,11 +1,14 @@
 Hi everyone! I’m Marco, a 4th year PhD student in [OS](https://ocean.ucsc.edu/), studying under [Professor Raphael M. Kudela](https://campusdirectory.ucsc.edu/cd_detail?uid=kudela). I’m currently studying how to nowcast particulate [domoic acid](https://en.wikipedia.org/wiki/Domoic_acid) events in the Pacific Northwest. Additionally, I am working on a project to update a hyperspectral [phytoplankton functional types](https://ioccg.org/group/pft/) detection algorithm to work with [PACE](https://pace.gsfc.nasa.gov/) spectra in Monterey Bay. 
 
-Ask me about:
+#Ask me about:
+
 Ocean color
+
 Accessing remote sensing data
+
 Phytoplankton - specifically Pseudo-Nitzschia
 
-Projects:
+#Projects:
 1) Building a particulate domoic acid (pDA) random forest hindcasting/nowcasting model
 -To do this, I’m working with a multidecadal in situ pDA dataset combined with remote sensing data and climate indices. Training, testing, and analyzing the results of the random forest model and its predictions.
 
