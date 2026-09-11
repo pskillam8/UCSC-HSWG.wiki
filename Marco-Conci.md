@@ -13,5 +13,7 @@ Projects:
 
 
 Some maybe helpful presentations:
+
 [A Brief Introduction to Optics and RS Spectra](https://docs.google.com/presentation/d/17FIy2tiBQl6HuNxFrfgh776vZ6FjdoM5fU00AOk2vYo/edit?usp=sharing)
+
 [Accessing PACE Data](https://docs.google.com/presentation/d/1sQZb5jo78537JfxaDlcUgTHieg-R2wh9VnAyLgGfUUw/edit?usp=sharing)
